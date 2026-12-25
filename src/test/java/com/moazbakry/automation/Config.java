@@ -1,4 +1,4 @@
-package org.example;
+package com.moazbakry.automation;
 
 public class Config {
     public static final String BROWSER = "chrome";
