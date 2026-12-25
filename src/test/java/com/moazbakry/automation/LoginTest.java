@@ -1,11 +1,11 @@
-package org.example;
+package com.moazbakry.automation;
 
 import org.testng.Assert;
 import org.testng.annotations.DataProvider;
 import org.testng.annotations.Test;
 
 
-public class LogTest extends BaseTest{
+public class LoginTest extends BaseTest{
 
 
     @Test(dataProvider = "credentials")

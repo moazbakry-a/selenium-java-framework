@@ -1,4 +1,4 @@
-package org.example;
+package com.moazbakry.automation;
 
 import org.openqa.selenium.OutputType;
 import org.openqa.selenium.TakesScreenshot;
